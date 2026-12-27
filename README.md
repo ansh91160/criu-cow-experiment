@@ -25,4 +25,4 @@ CRIU criu-dev at 6d76544a1.
 
 ## What I learned
 
-(The experiment showed that Linux uses copy-on-write (COW) to let the parent and its children share physical memory after fork(). This is reflected in the PSS values: each of the three processes had about 34 MB of proportional memory, suggesting that they shared roughly 100 MB of resident memory in total. However, the CRIU page-image size increased from approximately 301 MB to 501 MB when the number of children increased from two to four, suggesting that the dump stored substantially more page data as the number of processes grew.)
+The experiment showed that Linux uses copy-on-write (COW) to let the parent and its children share physical memory after fork().After restore, this is reflected in the PSS values: each of the three processes had about 34 MB of proportional memory, suggesting that they shared roughly 100 MB of resident memory in total. However, the CRIU page-image size increased from approximately 301 MB to 501 MB when the number of children increased from two to four, suggesting that the dump stored substantially more page data as the number of processes grew.
