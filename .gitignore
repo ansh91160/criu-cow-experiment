@@ -1,0 +1,6 @@
+# compiled program
+/cow_demo
+
+# CRIU logs and dump images produced by test.sh
+/logs/
+*.img
